@@ -1,0 +1,18 @@
+{
+  "decision_id": "SMB-CREDIT-001",
+  "title": "AI-assisted credit-limit recommendation",
+  "context": {
+    "high_impact": true,
+    "uses_sensitive_data": true,
+    "affects_external_people": true,
+    "automated_action": false
+  },
+  "responses": {
+    "human_oversight": 3,
+    "transparency": 2,
+    "fairness_testing": 1,
+    "privacy_controls": 3,
+    "evidence_quality": 2,
+    "accountability": 2
+  }
+}
