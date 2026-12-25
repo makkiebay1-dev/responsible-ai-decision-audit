@@ -1,0 +1,18 @@
+{
+  "decision_id": "PROCUREMENT-001",
+  "title": "AI-assisted supplier shortlist for a one-time poster order",
+  "context": {
+    "high_impact": false,
+    "uses_sensitive_data": false,
+    "affects_external_people": true,
+    "automated_action": false
+  },
+  "responses": {
+    "human_oversight": 3,
+    "transparency": 3,
+    "fairness_testing": 2,
+    "privacy_controls": 3,
+    "evidence_quality": 3,
+    "accountability": 1
+  }
+}
